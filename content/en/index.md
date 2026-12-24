@@ -45,6 +45,13 @@ He is Vice President of the Japan Society of Logistics and Shipping Economics an
 - Part-time Researcher, Planning and Research Department, [Japan Maritime Center](<https://www.jpmac.or.jp/en/>), Jun. 2007 - Mar.2011.
 - Adjunct Lecturer, [College of Economics, Kanto Gakuin University](<http://univ.kanto-gakuin.ac.jp/index.php/ja/home-english.html>) , Apr. 2004 - Sep.2011. Introductory Macroeconomics, Introductory Microeconomics, Introductory Statistics, Introductory Mathematics, Contemporary Economics (Undergraduate).
 
+### Education
+
+- Completed doctoral coursework without degree, Department of International Development Engineering, Graduate School of Science and Engineering, Tokyo Institute of Technology, Sep. 2016 (Ph.D. awarded in Sep. 2018).
+- Completed doctoral coursework without degree, Graduate School of Economics, The University of Tokyo, Mar. 2005.
+- Master's program, Graduate School of Economics, The University of Tokyo, Mar. 1999.
+- Undergraduate program in Socio-Economic Planning, University of Tsukuba, Mar. 1997.
+
 ### Degrees
 
 - Ph.D, [Tokyo Institute of Technology](<https://www.titech.ac.jp/english/>), Sep.2018.
@@ -94,3 +101,24 @@ He is Vice President of the Japan Society of Logistics and Shipping Economics an
 - Editorial Committee Member: Japan Logistics Society, Nov. 2021 - present.
 - In charge of the Kanto Chapter: Japan Logistics Society, Sep. 2023 - present.
 - Councilor: The Japan Society of Public Utility Economics, Jun. 2024 - present.
+
+## External Committees
+
+- Member, Committee on the Relocation and Donation of Library Materials, Japan Maritime Center, Apr. 2021 - Jun. 2021.
+- Member, Study Committee for the Establishment of a High-Quality ASEAN Cold Chain Network, Japan Transport and Tourism Research Institute, Jun. 2021 - Mar. 2023.
+- Member, Study Group on the Organization of Maritime Data, Japan Maritime Public Relations Center, Mar. 2022 - present.
+- Member, Research Committee on Expressways and Logistics Policy Trends, Express Highway Research Foundation of Japan, May 2022 - Mar. 2026.
+- Mentor, NEDO Supply Chain Data Challenge, Jul. 2022 - Dec. 2022.
+- Member, Study Group on Promoting Modal Shift through the Port of Yokkaichi, Chubu Regional Development Bureau, Ministry of Land, Infrastructure, Transport and Tourism (MLIT), Sep. 2022 - Feb. 2023.
+- Member, Study Group on Improving Business Practices in Coastal Shipping, Maritime Bureau, MLIT, Jul. 2024 - Mar. 2025.
+- Member, Maritime Industry Committee, Japan Maritime Center, Nov. 2024 - present.
+- Member, Study Group on the "Standard Approach" to Calculating Freight Rates and Charter Hire in Coastal Shipping, Maritime Bureau, MLIT, Apr. 2025 - Mar. 2026.
+- Chair, Committee on Guidelines for Promoting Fair Transactions in Port Transport Business, Ports and Harbours Bureau, MLIT, Sep. 2025 - Feb. 2026.
+- Member, Expert Study Group on the Review of Systems and Taxation for Ocean Shipping, Maritime Bureau, MLIT, Oct. 2026 - present.
+
+## Teaching
+
+- Doctoral dissertations: chief examiner for 1 (Graduate School of Commerce, Takushoku University).
+- Master's theses: chief examiner for 1 and co-examiner for 6 (Graduate School of Commerce, Takushoku University).
+- Undergraduate seminar: 48 students in total (Faculty of Commerce, Takushoku University), including 7 in the 2026 academic year.
+- Undergraduate seminar: 28 students in total (Faculty of Economics, Kanagawa University), including 28 in the 2026 academic year.
