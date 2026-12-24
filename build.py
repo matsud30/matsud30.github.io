@@ -3,6 +3,7 @@
 使い方:  python -X utf8 build.py
 書き方:  「## 見出し」「- 箇条書き」「  - 一段下げ」「[文字](<URL>)」「*斜体*」だけを使う．
         見出しの後ろに {pub} を付けると，左に年が並ぶ業績リストになる．
+        「![書名 | 説明](<URL>) 画像名.jpg」を続けて書くと，表紙が横に並ぶ（画像は images/ に置く）．
         {{名前}} と書くと content/shared/名前.md が入る（日英で同じ業績を使い回すため）．
 """
 import datetime, html, re, shutil
@@ -44,19 +45,27 @@ def year_of(text):
     return found[-1] if found else ""
 
 
-def render(body):
+def render(body, up=""):
     out, toc, mode, last, pub = [], [], None, None, False
 
     def close():
         nonlocal mode
         if mode:
-            out.append("</ul>")
+            out.append("</div>" if mode == "books" else "</ul>")
         mode = None
 
     for line in body.split("\n"):
         if not line.strip():
             continue
-        if line.startswith("## "):
+        book = re.match(r"!\[(.+?) \| (.+?)\]\(<([^>]*)>\) (\S+)", line)
+        if book:
+            if mode != "books":
+                close()
+                out.append('<div class="books">')
+                mode = "books"
+            t, note, url, img = (html.escape(x) for x in book.groups())
+            out.append(f'<a href="{url}"><img src="{up}images/{img}" alt="{t}"><span>{note}</span></a>')
+        elif line.startswith("## "):
             close()
             pub, last = "{pub}" in line, None
             title = line[3:].replace("{pub}", "").strip()
@@ -94,8 +103,8 @@ def page(lang, name):
     head, body = raw.split("\n---\n", 1)
     meta = dict(x.split(": ", 1) for x in head.split("\n"))
     body = re.sub(r"\{\{(\w+)\}\}", lambda m: (SRC / "shared" / f"{m[1]}.md").read_text(encoding="utf-8"), body)
-    content, toc = render(body)
     up = "" if lang == "ja" else "../"
+    content, toc = render(body, up)
     nav = "".join(
         f'<a href="{p}.html"{" aria-current=page" if p == name else ""}>{label}</a>' for p, label in PAGES[lang])
     other = "en" if lang == "ja" else "ja"
@@ -140,4 +149,5 @@ if __name__ == "__main__":
             (OUT / url_of(lang, name)).write_text(page(lang, name), encoding="utf-8", newline="\n")
             print("OK", url_of(lang, name))
     shutil.copy(ROOT / "style.css", OUT / "style.css")
+    shutil.copytree(ROOT / "images", OUT / "images", dirs_exist_ok=True)
     (OUT / ".nojekyll").write_text("")

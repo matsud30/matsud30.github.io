@@ -1,6 +1,11 @@
 title: Takuma Matsuda
 lead: Professor, Faculty of Economics, Kanagawa University. Maritime economics and international logistics.
 ---
+![コンテナ海運が世界を動かす | Kadokawa, 2026](<https://www.kadokawa.co.jp/product/322502001203/>) container.jpg
+![日の丸コンテナ会社ONEはなぜ成功したのか？ | Nikkei BP (co-authored), 2023](<https://bookplus.nikkei.com/atcl/column/032900009/012400266/>) one.jpg
+![新国際物流論 基礎からDXまで | Koyo Shobo (co-authored), 2022](<http://www.koyoshobo.co.jp/book/b611766.html>) logistics.jpg
+![物流が社会を変える | Dobunkan Shuppan (contributor), 2026](<https://www.dobunkan.co.jp/books/detail/003550>) logiq.jpg
+
 ## About
 
 Prof. Dr. Takuma Matsuda is a professor in the Faculty of Economics, Kanagawa University, and a visiting researcher at the Japan Maritime Center. He graduated from the University of Tsukuba (Socio-Economic Planning) and received his Ph.D. degree from Tokyo Institute of Technology in 2018. Before joining Kanagawa University in 2025, he was a senior researcher at the Japan Maritime Center and a professor in the Faculty of Commerce, Takushoku University. His academic areas of interest include maritime economics, container shipping and international logistics, and transportation economics.

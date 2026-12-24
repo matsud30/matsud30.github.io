@@ -1,6 +1,11 @@
 title: 松田琢磨
 lead: 神奈川大学経済学部 教授／海運経済学・国際物流
 ---
+![コンテナ海運が世界を動かす | 角川新書，2026年](<https://www.kadokawa.co.jp/product/322502001203/>) container.jpg
+![日の丸コンテナ会社ONEはなぜ成功したのか？ | 日経BP（共著），2023年](<https://bookplus.nikkei.com/atcl/column/032900009/012400266/>) one.jpg
+![新国際物流論 基礎からDXまで | 晃洋書房（共著），2022年](<http://www.koyoshobo.co.jp/book/b611766.html>) logistics.jpg
+![物流が社会を変える | 同文舘出版（分担執筆），2026年](<https://www.dobunkan.co.jp/books/detail/003550>) logiq.jpg
+
 {{news_ja}}
 
 ## 略歴
