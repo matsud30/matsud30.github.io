@@ -42,7 +42,7 @@ lead: 神奈川大学経済学部 教授／海運経済学・国際物流
 - [NewsPicksプロピッカー](<https://newspicks.com/user/6631440>)，2021年5月 - 現在．
 - [拓殖大学経営経理研究所](<https://www.takushoku-u.ac.jp/summary/laboratory/management-accounting.html>) 研究員，2020年5月 - 2025年3月．
 - [（公財）日本海事センター](<http://www.jpmac.or.jp/>)企画研究部 客員研究員，2020年4月 - 現在．
-- [日本大学経済学部](<https://www.eco.nihon-u.ac.jp/>)，2015年9月 - 2019年3月．マクロ経済学I (学部生向け)
+- [日本大学経済学部](<https://www.eco.nihon-u.ac.jp/>)，2015年4月 - 2019年3月．マクロ経済学I (学部生向け)
 - [東京海洋大学大学院海洋科学技術研究科](<https://www.kaiyodai.ac.jp/>)，2015年9月 - 2018年3月．海事政策論（大学院生向け; 分担）
 - [立教大学経営学部](<http://cob.rikkyo.ac.jp/>)，2011年9月 - 2015年3月．金融組織論(学部生向け)
 - [横浜市立大学国際教養学部](<https://www.yokohama-cu.ac.jp/academics/liberalarts/index.html>)，2010年4月 - 2015年3月．金融システム論，地方金融論(学部生向け)

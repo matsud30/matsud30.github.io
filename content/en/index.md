@@ -38,7 +38,7 @@ He is Vice President of the Japan Society of Logistics and Shipping Economics an
 - [NewsPicks Pro Picker](<https://newspicks.com/user/6631440>), May 2021 - present.
 - Researcher, Business Research Institute, Takushoku University, May 2020 - Mar.2025.
 - Visiting Researcher, Planning and Research Department, [Japan Maritime Center](<https://www.jpmac.or.jp/en/>), Apr. 2020 - present.
-- Adjunct Lecturer, [Nihon University, College of Economics](<http://www.eco.nihon-u.ac.jp/english/>), Sep. 2015 - Mar. 2019. Introductory Macroeconomics (Undergraduate).
+- Adjunct Lecturer, [Nihon University, College of Economics](<http://www.eco.nihon-u.ac.jp/english/>), Apr. 2015 - Mar. 2019. Introductory Macroeconomics (Undergraduate).
 - Adjunct Lecturer, [Graduate School of Marine Science and Technology, Tokyo University of Marine Science and Technology](<https://www.g.kaiyodai.ac.jp/english/>), Sep. 2015 - Mar.2018. Advanced Lecture in Maritime Policy (Graduate; English Lecture from 2016).
 - Adjunct Lecturer, [College of Business, Rikkyo University](<http://cob.rikkyo.ac.jp/en/>), Sep. 2011 - Mar.2015. Financial Institutions(Microeconomics of Banking; Undergraduate).
 - Adjunct Lecturer, [International College of Arts and Sciences , Yokohama City University](<https://www.yokohama-cu.ac.jp/english/>) , Apr. 2010 - Mar.2015. Financial Institutions (Microeconomics of Banking; Undergraduate), Regional Banking (Undergraduate).
