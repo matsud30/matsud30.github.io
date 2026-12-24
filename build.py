@@ -6,7 +6,7 @@
         「![書名 | 説明](<URL>) 画像名.jpg」を続けて書くと，表紙が横に並ぶ（画像は images/ に置く）．
         {{名前}} と書くと content/shared/名前.md が入る（日英で同じ業績を使い回すため）．
 """
-import datetime, html, re, shutil
+import datetime, hashlib, html, re, shutil
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -16,6 +16,8 @@ PAGES = {
     "en": [("index", "Profile"), ("research", "Research")],
 }
 NAME = {"ja": "松田琢磨", "en": "Takuma Matsuda"}
+# 見た目を変えたとき，閲覧者の端末に古い style.css が残らないようにする目印
+CSS_VER = hashlib.md5((ROOT / "style.css").read_bytes()).hexdigest()[:8]
 DESC = {"ja": "神奈川大学経済学部", "en": "Kanagawa University"}
 
 
@@ -121,7 +123,7 @@ def page(lang, name):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(meta['lead'])}">
-<link rel="stylesheet" href="{up}style.css">
+<link rel="stylesheet" href="{up}style.css?v={CSS_VER}">
 </head>
 <body>
 <header><div class="bar">
