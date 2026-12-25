@@ -32,9 +32,17 @@ lead: 研究や実務に役立つ，海運と国際物流のデータ
 
 日本の輸出入の最も網羅的な公式統計．HSコード品目別，相手国別，税関別（日本の港別），輸送モード別（海上コンテナ・航空）の金額・数量を月次（速報）と確報で公表．
 
-### [国土交通省 港湾統計](<https://www.mlit.go.jp/k-toukei/>)
+### [国土交通省 港湾統計](<https://www.mlit.go.jp/k-toukei/kouwan.html>)
 
-日本国内のすべての主要港湾における入港船舶，取扱貨物量，コンテナ取扱個数（TEU），品目別貨物量などの公式統計．月報・年報あり．
+日本国内のすべての主要港湾における入港船舶，取扱貨物量，コンテナ取扱個数（TEU），品目別貨物量などの公式統計．月報・年報あり．主要6港（東京・川崎・横浜・名古屋・大阪・神戸）の輸出入コンテナ個数は速報もある．
+
+### [国土交通省 内航船舶輸送統計](<https://www.mlit.go.jp/k-toukei/naikouyusoutoukei.html>)
+
+内航海運の貨物輸送量の公式統計．貨物船・油送船別などの輸送量を速報・月報・年報で公表．月報には燃料消費量も載っている．統計表はe-Statから入手できる．
+
+### [日本銀行 企業物価指数](<https://www.boj.or.jp/statistics/pi/cgpi_release/>)
+
+企業間で取引される商品の価格指数．国内企業物価指数のほか，輸出物価指数と輸入物価指数がある．毎月公表．為替や運賃と輸入物価の関係をみるときに使える．
 
 ### [海洋状況表示システム「海しる」（海上保安庁）](<https://www.msil.go.jp/>)
 
@@ -52,15 +60,19 @@ lead: 研究や実務に役立つ，海運と国際物流のデータ
 
 ### [IMF PortWatch](<https://portwatch.imf.org/>)
 
-国際通貨基金（IMF）とオックスフォード大学が共同開発した，海上貿易の途絶リスクを監視・シミュレーションするプラットフォーム（2023年11月公開）．世界の主要2,065港と28のチョークポイント（マラッカ海峡，スエズ運河，パナマ運河など）の船舶寄港状況を，UN Global PlatformのAIS衛星データを用いて準リアルタイムで可視化．世界の海上貿易の99%（約14兆ドル）をカバー．災害・地政学リスクによる港湾閉鎖が他国・グローバルサプライチェーンへ及ぼす波及効果（スピルオーバー）をシミュレートする機能もあり，政策研究・実務分析に強い．完全無料・データダウンロード可能．
+国際通貨基金（IMF）とオックスフォード大学が共同開発した，海上貿易の途絶リスクを監視・シミュレーションするプラットフォーム（2023年11月公開）．世界の主要港と28のチョークポイント（マラッカ海峡，スエズ運河，パナマ運河など）の船舶寄港状況を，UN Global PlatformのAIS衛星データを用いて準リアルタイムで可視化．世界の海上貿易の99%（約14兆ドル）をカバー．災害・地政学リスクによる港湾閉鎖が他国・グローバルサプライチェーンへ及ぼす波及効果（スピルオーバー）をシミュレートする機能もあり，政策研究・実務分析に強い．完全無料・データダウンロード可能．
 
 ### [World Bank Open Data](<https://data.worldbank.org/>)
 
-世界銀行が公開する開発・経済統計の総合データベース．物流効率指標（Logistics Performance Index, LPI）は2年に1度更新され，各国の物流環境を6つの観点でスコア化．国際比較研究の標準指標．
+世界銀行が公開する開発・経済統計の総合データベース．貿易，産業，インフラなどの指標を国別・年次で取得できる．
+
+### [World Bank LPI 2.0（Logistics Performance Indicators）](<https://lpi.worldbank.org/>)
+
+世界銀行の物流指標．航空・海運・郵便の実際の輸送追跡データをもとに，国際サプライチェーンの速さとつながりを21の国別指標で示す（収録は2023年と2024年）．総合順位はない．物流事業者へのアンケートに基づく従来の物流効率指標（LPI，2007〜2023年）は2023年版で更新を終えたが，過去の結果は同じサイトで見られる．
 
 ### [IMO GISIS（Global Integrated Shipping Information System）](<https://gisis.imo.org/Public/>)
 
-国際海事機関（IMO）の公開情報システム．Port Reception Facilities，Marine Casualties，Piracy and Armed Robbery，MARPOL関連の通報情報など，規制・安全関連の公的データが利用可能．
+国際海事機関（IMO）の公開情報システム．Port Reception Facilities，Marine Casualties，Piracy and Armed Robbery，MARPOL関連の通報情報など，規制・安全関連の公的データが利用可能．利用にはログイン（アカウント）が必要．
 
 ### [OECD/ITF Transport Statistics](<https://www.itf-oecd.org/transport-statistics>)
 
@@ -80,6 +92,18 @@ MarineTrafficと並ぶ代表的なAISベースの船舶位置情報サービス�
 
 Google・Oceana・SkyTruthが共同運営する非営利プロジェクト．漁船を中心に世界中の船舶のAISデータを完全オープンデータとして公開．データダウンロードもAPIも無料．違法漁業・海洋保護研究の標準データ．
 
+## チョークポイント・運河
+
+世界28か所のチョークポイントの通航状況は，上の[IMF PortWatch](<https://portwatch.imf.org/>)でも見られます．
+
+### [パナマ運河庁 通航統計](<https://pancanal.com/en/statistics/>)
+
+パナマ運河の通航隻数，通航料，船種別の通航量などを会計年度（10月〜翌年9月）ごとに公表．
+
+### [米国エネルギー情報局（EIA）World Oil Transit Chokepoints](<https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints>)
+
+ホルムズ海峡，マラッカ海峡，スエズ運河，バブ・エル・マンデブ海峡など，主なチョークポイントと喜望峰を通る石油の量をまとめた分析．年ごとの推移を表で比較できる．
+
 ## 運賃指数・市況
 
 ### [Baltic Exchange（BDI など）](<https://www.balticexchange.com/>)
@@ -88,19 +112,37 @@ Google・Oceana・SkyTruthが共同運営する非営利プロジェクト．漁
 
 ### [SCFI（Shanghai Containerized Freight Index）](<https://en.sse.net.cn/indices/scfinew.jsp>)
 
-上海航運交易所が公表する，上海発の主要15航路のスポットコンテナ運賃指数．週次（毎週金曜）で発表され，コンテナ市況の最も注目される指標のひとつ．
+上海航運交易所が公表する，上海発の主要航路のスポットコンテナ運賃指数．週次（毎週金曜）で発表され，コンテナ市況の最も注目される指標のひとつ．
 
 ### [CCFI（China Containerized Freight Index）](<https://en.sse.net.cn/indices/ccfinew.jsp>)
 
 上海航運交易所が発表する，中国発主要航路のコンテナ運賃指数．SCFIがスポット運賃のみに対し，CCFIはスポットと契約運賃の両方を反映している．
 
-### [Drewry World Container Index（WCI）](<https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry>)
+### [Drewry World Container Index（WCI）](<https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry>)
 
 英Drewryが算出する，主要8航路の40ftコンテナのスポット運賃指数．週次で更新され，グラフはサイト上で公開．詳細データは有料サブスクリプション．
 
-### [Freightos Baltic Index（FBX）](<https://fbx.freightos.com/>)
+### [Freightos Baltic Index（FBX）](<https://www.freightos.com/enterprise/terminal/freightos-baltic-index-global-container-pricing-index/>)
 
 FreightosとBaltic Exchangeが共同算出する，コンテナのデイリー・スポット運賃指数．航路別運賃の日次変動が見られる比較的新しい指数．
+
+### [ニューヨーク連銀 Global Supply Chain Pressure Index（GSCPI）](<https://www.newyorkfed.org/research/policy/gscpi>)
+
+世界の供給網のひっ迫度を1つにまとめた月次の指数．Baltic Dry Index，コンテナ船の用船料指数（Harpex），製造業の購買担当者へのアンケートなどを組み合わせている．運賃と物価の関係を分析するときに使える．
+
+## 環境・燃料
+
+### [THETIS-MRV（EU）](<https://mrv.emsa.europa.eu/>)
+
+EUの規則に基づいて報告された，船舶の燃料消費とCO2排出のデータ．EU・EEAの港に寄港する総トン数5,000トン超の大型船が対象．船ごとに検索でき，データのダウンロードもできる．
+
+### [IMO 燃料消費データ（DCS）](<https://www.imo.org/en/ourwork/environment/pages/data-collection-system.aspx>)
+
+総トン数5,000トン以上の船舶が報告する燃料消費量を，IMOがまとめた年次報告書．データベース自体は加盟国向けだが，匿名化した集計の報告書は公開されている．
+
+### [Ship & Bunker](<https://shipandbunker.com/prices>)
+
+船舶用燃料油の価格情報サイト．シンガポール，ロッテルダム，フジャイラ，ヒューストンなど主要港のVLSFO，HSFO，MGOの価格を掲載．
 
 ## 関連団体・業界資料
 
@@ -116,11 +158,11 @@ FreightosとBaltic Exchangeが共同算出する，コンテナのデイリー�
 
 海事政策，船員，造船，海運業の許認可関連情報．年次の「海事レポート」（海事白書）はPDFで無料公開され，日本海事産業の全体像把握に最適．
 
-### [日本海事広報協会『Shipping Now 2025/2026』](<https://www.kaijipr.or.jp/shipping_now/>)
+### [日本海事広報協会『日本の海運 SHIPPING NOW 2026-2027』](<https://www.kaijipr.or.jp/shipping_now/>)
 
-PDFで無料公開され，日本海事産業の全体像把握に最適．
+PDFで無料公開され，日本海事産業の全体像把握に最適．掲載しているグラフや表の画像も配布されている．
 
-### [日本内航海運組合総連合会『データで読み解く内航海運』](<https://www.naiko-kaiun.or.jp/img/naiko_data2024.pdf>)
+### [日本内航海運組合総連合会『データで読み解く内航海運』2025年度版](<https://www.naiko-kaiun.or.jp/img/naiko_data2025.pdf>)
 
 PDFで無料公開され，内航海運に関する幅広いデータをみることができる．巻末にはインターネットでの入手元も記載．
 
@@ -164,6 +206,6 @@ PDFで無料公開され，内航海運に関する幅広いデータをみる�
 
 オランダの海事調査会社．コンテナ船社の財務分析，ロロ船・リーファー船・近海航路など，ニッチなセグメントの分析レポートに強い．学術論文でも引用される．
 
-最終更新：2026年4月
+最終更新：2026年12月
 
 各リンク先のデータ更新頻度・利用条件は各サイトをご確認ください．
